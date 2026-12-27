@@ -1,3 +1,6 @@
+<img width="922" height="302" alt="image" src="https://github.com/user-attachments/assets/e4d36584-9969-415f-ba7b-15a0a256f983" />
+
+
 <img align="right" alt="GIF" src="https://github.com/Keertijanm/keertijanm/blob/main/wave.gif" width="505px" /><br>
 # Hi there, I'm Keerti 👋
 
@@ -24,7 +27,7 @@ Clean architecture, reusable code, test-driven workflows, developer-friendly too
 
 📫 Let's Connect
 
-* LinkedIn: [https://linkedin.com/in/keertijanm](https://linkedin.com/in/keertijanm)
+* LinkedIn: https://www.linkedin.com/in/keerti-gupta-907793202/
 * GitHub: [https://github.com/Keertijanm](https://github.com/Keertijanm)
 * Email: [keertigupta099@gmail.com](mailto:keertigupta099@gmail.com)
 
