@@ -1,215 +1,124 @@
-<img width="922" height="302" alt="image" src="https://github.com/user-attachments/assets/e4d36584-9969-415f-ba7b-15a0a256f983" />
+# Hi, I'm Keerti Gupta 👋
 
+Software Engineer and QA Engineer with 3+ years of experience building distributed services, full-stack web applications, visual monitoring platforms, and scalable automation frameworks.
 
-<img align="right" alt="GIF" src="https://github.com/Keertijanm/keertijanm/blob/main/wave.gif" width="505px" /><br>
-# Hi there, I'm Keerti 👋
+I work across backend development, frontend development, test automation, API testing, DevOps, and computer vision. My experience includes Node.js microservices, React and Next.js applications, Shopify integrations, Playwright and Selenium automation, Docker and Kubernetes workflows, and BDD-based quality engineering.
 
-## About Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Keerti_Gupta-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerti-gupta-907793202/)
+[![Email](https://img.shields.io/badge/Email-keertigupta099%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:keertigupta099@gmail.com)
+[![Phone](https://img.shields.io/badge/Phone-%2B91_8009853170-25D366?style=flat&logo=whatsapp&logoColor=white)](tel:+918009853170)
 
-I'm a Software Engineer with 2+ years of hands-on experience building scalable full-stack web applications, leading QA automation initiatives, and contributing to AI/ML-integrated systems. I enjoy working at the intersection of development, testing, and DevOps — where robust systems and clean code meet real-world impact.
+## Professional Experience
 
-🔧 Tech Stack
-Languages: Python, JavaScript, TypeScript, HTML, CSS, SQL
-Frameworks/Libraries: React, Next.js, Node.js, Selenium, Behave (BDD), OpenCV, YOLOv8
-Tools & Platforms: Git, Bitbucket, Redis, Nginx, Postman, JIRA, Confluence, Allure
-Practices: Agile, BDD, Automation, E2E Testing, CI/CD, Cross-team Collaboration
+### Software Engineer - Mercan
+**June 2023 - Present | India**
 
-🚀 What I Work On
+- Architected and enhanced the **Prometheus Visual Monitoring Platform**, a distributed microservice application built with Node.js, Next.js, React, PostgreSQL, Redis, and WebSockets.
+- Built React UI components and TypeScript server routes with Redis caching and live image streams.
+- Developed Shopify automation with GraphQL, product synchronization, and task scheduling.
+- Implemented Docker and Kubernetes configuration for local and production deployments.
+- Reduced the image-capture workflow from approximately 3-5 minutes to 10-20 seconds using concurrent processing and a shrinking-image pipeline.
+- Rebuilt the worker image and multi-stage Docker image to reduce worker memory and image size.
+- Built a pixel-level visual comparison engine using React and pixelmatch, and integrated Jira and Slack notifications.
 
-* 🧩 Building internal tools and web dashboards that automate business processes
-* 🧪 Designing automation frameworks for staging/production-level QA
-* ⚙️ Deploying full-stack tools using DevOps pipelines and cron-based task schedulers
-* 👁️‍🗨️ Contributing to smart visual QA tools with computer vision and ML integration
-* 🧠 Continuously learning about scalable systems, GCP, and production engineering best practices
+### Software Engineer - CR&F
+**February 2023 - November 2023**
 
-💬 What I Love
-Clean architecture, reusable code, test-driven workflows, developer-friendly tools, meaningful collaboration, and always staying curious.
+- Built REST API and database automation systems using Behave BDD and Python.
+- Implemented heartbeat tracking for Shopify storefronts, including tenant and store lifecycle data.
+- Developed Storefront Orchestrator workflows for BDD validation of product eligibility and product variant API rules.
 
-📫 Let's Connect
+### Software Engineer - QA Order Sync Validator & ORCA Smart-Box QA
+**August 2022 - February 2023**
 
-* LinkedIn: https://www.linkedin.com/in/keerti-gupta-907793202/
-* GitHub: [https://github.com/Keertijanm](https://github.com/Keertijanm)
-* Email: [keertigupta099@gmail.com](mailto:keertigupta099@gmail.com)
+- Built an end-to-end BDD automation framework validating order integrity across Shopify and middleware systems.
+- Validated middleware database changes and Shopify order API responses.
+- Developed a Shopify Storefront Extension for automated product condition reports.
 
+### Web & Frontend Development Intern - Immensephere
+**August 2022 - February 2023 | Remote**
 
+- Built responsive web applications using React.js, Node.js, JavaScript ES6+, HTML5, CSS3, and Bootstrap.
+- Developed reusable frontend components and client-side functionality.
 
-## Skills and Technologies
-- Java
-- Data Structures
-- HTML/CSS
-- JavaScript
-- React
-- Node.js
-- Express
-- MongoDB
-- Problem Solving
-- Team Comunication
+## Featured Projects
 
+- **[FitMasti](https://github.com/Keertijanm/fitmasti)** ([Live Demo](https://keertijanm.github.io/fitmasti/)) - Free, installable motion-fitness PWA for kids, families, schools, and PE classes. Uses real-time on-device camera body tracking for jumping, squats, yoga poses, dance, and body-based games, with no video recording or upload.
+- **[Result Management System - MERN](https://github.com/Keertijanm/resultmanagmentsystem)** - Academic examination and marks portal built with the MERN stack.
+- **[Real-Time Weather App - React](https://github.com/Keertijanm/weather-web)** - Location-based weather forecasting application using OpenWeather REST APIs.
+- **[Online Consulting Website](https://github.com/Keertijanm/P05Keerti)** - Full-stack website for managing appointments and online consultations.
+- **[To-Do List](https://github.com/Keertijanm/todolist)** - Task management application.
+- **[Emoji Search](https://github.com/Keertijanm/emoji-search-web)** - Searchable emoji web interface.
+- **[Calculator](https://github.com/Keertijanm/calculator)** - Browser-based calculator.
+- **[Calendar](https://github.com/Keertijanm/Calendar-project)** - Calendar web application.
 
+## Skills
+
+**Languages:** TypeScript, JavaScript (ES6+), Python, SQL, Java, HTML5, CSS3
+
+**Frontend:** React.js 18, Next.js 15, Tailwind CSS, Redux Toolkit, Playwright
+
+**Backend:** Node.js, Express.js, REST APIs, PostgreSQL, MySQL, MongoDB, Redis
+
+**DevOps:** Docker, Kubernetes, AWS S3, Jenkins, SonarQube, CI/CD
+
+**Automation & QA:** Selenium, Playwright, Puppeteer, CDP, Cucumber, Behave, Jest, Pytest, Allure, Locust
+
+**Computer Vision:** OpenCV, YOLOv8
+
+**Shopify:** Storefront/Admin APIs, MCP, GraphQL
+
+**Tools:** Git, GitHub, Bitbucket, JIRA, Confluence, GitHub Actions
 
 ## Education
 
-- Bachelor of technology in Information Technology from AKTU University
+**B.Tech - Computer Science & Engineering**
+
+AKTU, Ghaziabad, India
+
+2019 - 2023 | Aggregate: 77.54%
+
 ## Certifications
 
-- Problem-Solving - <a href ="https://www.hackerrank.com/certificates/089915377521"> Certification by HackerRank </a>
-- Java-Project development -  <a href ="https://www.udemy.com/certificate/UC-eeed17a6-1a58-41d6-a5ea-9409df41544e/"> Certification by Udemy </a>
-- Front-End development - <a href ="https://www.udemy.com/certificate/UC-997f5958-6387-47c4-b8d2-4b0ad2c92a68/"> Certification by Udemy </a>
-- Data Structures - <a href ="https://www.coursera.org/account/accomplishments/verify/6JFZELTPEKS8?utm_source=link&utm_medium=certificate&utm_content=cert_image&utm_campaign=sharing_cta&utm_product=course"> Certification by Coursera </a>
+- Problem Solving - HackerRank
+- Java Project Development - Udemy
+- Front-End Development - Udemy
+- Data Structures - Coursera
 
-# My projects-
-please click on toggle buttone 👆 for project demo and github links for project detail.
-<hr>
+## Achievements
 
-<details>
- <summary> <h2 style="font-size:24px;">
- 1. Online consulting website - https://github.com/Keertijanm/P05Keerti
- </h2>
- </summary>
+- Saved 1,500+ manual engineering hours per year across 20+ global engineering teams through QA automation.
+- Achieved 0.89 mAP50 with a YOLOv8-based object detector for a computer vision project.
+- Participant in Smart India Hackathon 2022.
+- Contributor during Hacktoberfest 2022.
 
-![image](https://user-images.githubusercontent.com/81510729/232183122-77bedf60-182a-41e1-922e-24a143462bec.png)
-![image](https://user-images.githubusercontent.com/81510729/232183128-4259dd4f-2e63-4891-8850-1826173fe270.png)
+## GitHub Stats
 
-</details>
-
-<hr>
-
-<details>
- <summary> <h2 style="font-size:24px;">
-2. Result managment system - https://github.com/Keertijanm/resultmanagmentsystem </h2>
-</summary>
-
-![image](https://github.com/Keertijanm/resultmanagmentsystem/blob/main/task5out1.JPG)
-</details>
-
-<hr>
-
-<details>
-<summary> <h2 style="font-size:24px;">3. Weather website - https://github.com/Keertijanm/weather-web </h2>
-</summary>
-
-https://user-images.githubusercontent.com/81510729/219851820-0f068743-d043-4179-bb21-50a508b419a5.mp4
-</details>
-<hr>
-
-<details>
- <summary> <h2 style="font-size:24px;">4. To-do list -https://github.com/Keertijanm/todolist </h2>
-</summary>
-
-![image](https://user-images.githubusercontent.com/81510729/187091516-7f8a6a0a-d2ba-440d-b57c-e4918dd7c9fc.png)
-</details>
-<hr>
-<details>
- <summary> <h2 style="font-size:24px;">5.Emoji -search website - https://github.com/Keertijanm/emoji-search-web </h2>
-</summary>
-
-![](https://github.com/Keertijanm/emoji-search-web/blob/main/emojisearch.PNG)
-
-</details>
-<hr>
-
-<details>
- <summary> <h2 style="font-size:24px;">6.Calculator - https://github.com/Keertijanm/calculator </h2>
-</summary>
-
-![image](https://github.com/Keertijanm/calculator/blob/main/task4out2.JPG)
-
-</details>
-<hr>
-
-<details>
- <summary> <h2 style="font-size:24px;">7.Calendar -https://github.com/Keertijanm/Calendar-project </h2>
-</summary>
-
-![image](https://github.com/Keertijanm/Calendar-project/blob/main/calendar.png)
-
-</details>
-<hr>
-
-<details>
-<summary> <h2 style="font-size:20px;">8.Rock-paper-scissor game website -https://github.com/Keertijanm/rock-paper-scissorkeerti</h2>
-</summary> 
-
-![image](https://user-images.githubusercontent.com/81510729/232183682-139cd56e-edcc-4cf5-85c8-83f441de806c.png)
-
-</details>
-
-<hr>
-
-<details>
- <summary><h2 style="font-size:20px;">9.Tutroial website -https://github.com/Keertijanm/MyAcademicprojects/tree/tutorial_website_Pr1</h2>
-</summary>
-
-![image](https://user-images.githubusercontent.com/81510729/232182857-1cb95cd9-b4fe-4523-bbe6-ded9c5b48f66.png)
-
-</details>
-
-<hr>
-
-<details>
- <summary> <h2 style="font-size:20px;">10.Donation website UI -https://github.com/Keertijanm/MyAcademicprojects/tree/donation_website_UI</h2>
-</summary>
-
-![image](https://user-images.githubusercontent.com/81510729/232182780-45da2f78-8fae-4b5b-8218-004216fa17d5.PNG)
-
-</details>
-
-<hr>
-
-## Contributions -
-
-### participate in smart india hackathon 2022
-![sih certificate_KeertiGupta](https://user-images.githubusercontent.com/81510729/233257812-4d1129af-cfc5-41e0-a754-c238cc4a8ae6.jpg)
-
-### Participate in Hacktoberfest 2022
-
-[![@keertijanm's Holopin board](https://holopin.me/keertijanm)](https://holopin.io/@keertijanm)
-
-
-<hr>
-
-## Contact
-
-If you have any questions or would like to connect, feel free to reach out to me via:
-
-- [LinkedIn](https://www.linkedin.com/in/keerti-gupta-907793202/)
-- Email: keertijanm@gmail.com
-
-
-<hr>
-  
-<h2> Techs and tools I use :</h2>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/c/c.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png"></code>
-<br>
-<hr>
-<h2>GitHub Stats</h2>
 <table>
   <tr>
     <td>
-      <a href="https://github.com/Keertijanm/"> 
+      <a href="https://github.com/Keertijanm/">
         <img align="center" src="https://github-readme-stats.vercel.app/api?username=keertijanm&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Keerti's GitHub Stats" width="400" />
       </a>
-     </td>
+    </td>
     <td>
-      <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keertijanm&theme=dark&show_icons=true">
+      <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keertijanm&theme=dark&show_icons=true" alt="Keerti's top languages">
     </td>
   </tr>
- 
 </table>
-<hr>
 
 [![trophy](https://github-profile-trophy.vercel.app/?username=keertijanm&theme=onedark&show_icons=true&column=8)](https://github.com/ryo-ma/github-profile-trophy)
-<hr>
 
-Thank you for taking the time to review my Github profile. If you have any questions or would like to discuss potential job opportunities, please don't hesitate to reach out to me.
+## Contributions
 
-<h2>Starring repos will be appreciated as your ❤️ for me. 😃 </h2>
+### Smart India Hackathon 2022
 
+[![SIH 2022](https://user-images.githubusercontent.com/81510729/233257812-4d1129af-cfc5-41e0-a754-c238cc4a8ae6.jpg)](https://sih.gov.in/)
 
-  
+### Hacktoberfest 2022
+
+[![@keertijanm's Holopin board](https://holopin.me/keertijanm)](https://holopin.io/@keertijanm)
+
+---
+
+Thank you for taking the time to review my GitHub profile. Feel free to reach out for software engineering, QA automation, or computer vision opportunities.
