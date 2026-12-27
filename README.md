@@ -10,16 +10,10 @@ I work across backend development, frontend development, test automation, API te
 
 ## Professional Experience
 
-### Software Engineer - Mercan
-**June 2023 - Present | India**
+### Software Engineer (3+ Years) - Transformative Ventures (TLS)
+**June 17, 2023 - Present | India**
 
-- Architected and enhanced the **Prometheus Visual Monitoring Platform**, a distributed microservice application built with Node.js, Next.js, React, PostgreSQL, Redis, and WebSockets.
-- Built React UI components and TypeScript server routes with Redis caching and live image streams.
-- Developed Shopify automation with GraphQL, product synchronization, and task scheduling.
-- Implemented Docker and Kubernetes configuration for local and production deployments.
-- Reduced the image-capture workflow from approximately 3-5 minutes to 10-20 seconds using concurrent processing and a shrinking-image pipeline.
-- Rebuilt the worker image and multi-stage Docker image to reduce worker memory and image size.
-- Built a pixel-level visual comparison engine using React and pixelmatch, and integrated Jira and Slack notifications.
+- Build and maintain software applications and automation solutions across development and quality engineering.
 
 ### Software Engineer - CR&F
 **February 2023 - November 2023**
