@@ -6,7 +6,6 @@ I work across backend development, frontend development, test automation, API te
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Keerti_Gupta-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/keerti-gupta-907793202/)
 [![Email](https://img.shields.io/badge/Email-keertigupta099%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:keertigupta099@gmail.com)
-[![Phone](https://img.shields.io/badge/Phone-%2B91_8009853170-25D366?style=flat&logo=whatsapp&logoColor=white)](tel:+918009853170)
 
 ## Professional Experience
 
@@ -14,17 +13,9 @@ I work across backend development, frontend development, test automation, API te
 **June 17, 2023 - Present | India**
 
 - Build and maintain software applications and automation solutions across development and quality engineering.
-
-### Software Engineer - CR&F
-**February 2023 - November 2023**
-
 - Built REST API and database automation systems using Behave BDD and Python.
 - Implemented heartbeat tracking for Shopify storefronts, including tenant and store lifecycle data.
 - Developed Storefront Orchestrator workflows for BDD validation of product eligibility and product variant API rules.
-
-### Software Engineer - QA Order Sync Validator & ORCA Smart-Box QA
-**August 2022 - February 2023**
-
 - Built an end-to-end BDD automation framework validating order integrity across Shopify and middleware systems.
 - Validated middleware database changes and Shopify order API responses.
 - Developed a Shopify Storefront Extension for automated product condition reports.
@@ -86,22 +77,6 @@ AKTU, Ghaziabad, India
 - Participant in Smart India Hackathon 2022.
 - Contributor during Hacktoberfest 2022.
 
-## GitHub Stats
-
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/Keertijanm/">
-        <img align="center" src="https://github-readme-stats.vercel.app/api?username=keertijanm&show_icons=true&line_height=27&count_private=true&title_color=ffffff&text_color=c9cacc&icon_color=2bbc8a&bg_color=1d1f21" alt="Keerti's GitHub Stats" width="400" />
-      </a>
-    </td>
-    <td>
-      <img align="right" src="https://github-readme-stats.vercel.app/api/top-langs/?username=keertijanm&theme=dark&show_icons=true" alt="Keerti's top languages">
-    </td>
-  </tr>
-</table>
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=keertijanm&theme=onedark&show_icons=true&column=8)](https://github.com/ryo-ma/github-profile-trophy)
 
 ## Contributions
 
