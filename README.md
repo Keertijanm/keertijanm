@@ -28,7 +28,7 @@ I work across backend development, frontend development, test automation, API te
 
 ## Featured Projects
 
-- **[FitMasti](https://github.com/Keertijanm/fitmasti)** ([Live Demo](https://keertijanm.github.io/fitmasti/)) - Free, installable motion-fitness PWA for kids, families, schools, and PE classes. Uses real-time on-device camera body tracking for jumping, squats, yoga poses, dance, and body-based games, with no video recording or upload.
+- **[FitMasti](https://github.com/Keertijanm/fitmasti)** ([Live Demo](https://keertijanm.github.io/fitmasti/)) - FitMasti website Free, installable motion-fitness PWA for kids, families, schools, and PE classes. Uses real-time on-device camera body tracking for jumping, squats, yoga poses, dance, and body-based games, with no video recording or upload.
 - **[Result Management System - MERN](https://github.com/Keertijanm/resultmanagmentsystem)** - Academic examination and marks portal built with the MERN stack.
 - **[Real-Time Weather App - React](https://github.com/Keertijanm/weather-web)** - Location-based weather forecasting application using OpenWeather REST APIs.
 - **[Online Consulting Website](https://github.com/Keertijanm/P05Keerti)** - Full-stack website for managing appointments and online consultations.
